@@ -2,6 +2,15 @@
 
 ## Notice
 
+> [!WARNING]
+> **End of Support Notice**
+> This repository is no longer maintained or supported by Newracom.
+> NRC7292_SW_PKG_v1.5.2 (released December 6, 2024) is the final release.
+> No further releases, bug fixes, or security updates will be provided, and
+> issues/pull requests will not be reviewed.
+> The existing code and releases remain available as-is for reference.
+> For new designs, please use NRC7394: https://github.com/newracom/nrc7394_sw_pkg
+
 > [!CAUTION]
 > The software package released here is specifically designed for the NRC7292 EVK, and the accompanying board data files in https://github.com/newracom/nrc7292_sw_pkg/tree/master/package/evk/binary and 
 https://github.com/newracom/nrc7292_sw_pkg/tree/master/package/evk/sw_pkg/nrc_pkg/sw/firmware are intended solely for this model.
